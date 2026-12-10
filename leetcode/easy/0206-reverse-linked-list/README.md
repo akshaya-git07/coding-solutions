@@ -47,8 +47,8 @@ Output: []
 
 **Language:** Java  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 43.8 MB (beats 51.35%)  
-**Submitted:** 2026-12-10T07:48:38.531Z  
+**Memory:** 43.4 MB (beats 95.49%)  
+**Submitted:** 2026-12-10T08:44:21.206Z  
 
 ```java
 /**
@@ -66,18 +66,13 @@ class Solution {
 
         ListNode prev = null;
         ListNode curr = head;
-
-        while (curr != null) {
-
-            ListNode next = curr.next;
-
+         
+        while(curr!=null){
+            ListNode Next = curr.next;
             curr.next = prev;
-
             prev = curr;
-
-            curr = next;
+            curr = Next;
         }
-
         return prev;
     }
 }
